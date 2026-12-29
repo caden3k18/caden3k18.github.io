@@ -7,15 +7,29 @@ main section{padding-block:clamp(2rem,5vw,4rem)}h1,h2,h3,p{margin-top:0}h1,h2,h3
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem}article{background:var(--panel);border:1px solid var(--line);border-radius:.8rem;padding:1.35rem}article p:last-child{margin-bottom:0}.card{overflow:hidden;padding:0}.card div{padding:1.35rem}.resources{border-top:1px solid var(--line)}.resources ul{padding-left:1.3rem}
 @media(max-width:44rem){.intro{grid-template-columns:1fr}.hero{align-items:end;padding-top:11rem;background-position:70% top;background-image:linear-gradient(0deg,#080d17 4%,#080d17dc 36%,#080d1740 88%),url("alethea-banner.png")}}
 
-.directory-controls { display:flex; flex-wrap:wrap; gap:1rem; align-items:end; margin:1.25rem 0; }
+nav a[aria-current="page"] { color:var(--text); text-decoration:underline; text-decoration-color:var(--accent); }
+.datasets-page .dataset-intro { gap:clamp(1rem,4vw,3rem); padding-bottom:clamp(1.5rem,4vw,3rem); }
+.dataset-intro h1 { font-size:clamp(2.3rem,5.7vw,4.7rem); }
+.dataset-intro img { aspect-ratio:2.35; object-position:center; }
+.datasets-page .directory { padding-top:1.75rem; border-top:1px solid var(--line); }
+.directory-controls { display:grid; grid-template-columns:minmax(0,2fr) minmax(8rem,1fr) auto; gap:.85rem; align-items:end; padding:1rem; border:1px solid var(--line); border-radius:.8rem; background:var(--panel); }
 .directory-controls[hidden],.dataset[hidden],#dataset-empty[hidden] { display:none; }
-.directory-controls label { display:grid; flex:1 1 12rem; gap:.25rem; color:var(--muted); }
-.directory-controls input,.directory-controls select { width:100%; font:inherit; color:var(--text); background:var(--panel); border:1px solid var(--line); border-radius:.4rem; padding:.55rem; }
-.directory-controls output { padding:.55rem 0; }
-.dataset { --thumb:#194755; overflow:hidden; padding:0; }
-.dataset[data-topic="Education"],.dataset[data-topic="Creative"] { --thumb:#41345d; }
-.dataset[data-topic="Vehicles"],.dataset[data-topic="Engineering"] { --thumb:#4d3b2d; }
-.dataset[data-topic="Software"] { --thumb:#253e64; }
-.dataset-thumb { display:grid; place-items:center; min-height:8rem; font:3.3rem/1 "Segoe UI Emoji","Apple Color Emoji",sans-serif; background:radial-gradient(ellipse at 50% 30%,var(--thumb),transparent 72%),repeating-linear-gradient(135deg,#ffffff0b 0 1px,transparent 1px 14px),#0a1221; border-bottom:1px solid var(--line); }
-.dataset-body { padding:1.15rem; }
-.dataset-topic { font-size:.84rem; margin-bottom:.45rem; }
+.directory-controls label { display:grid; min-width:0; gap:.25rem; color:var(--muted); }
+.directory-controls input,.directory-controls select { min-width:0; width:100%; min-height:2.8rem; font:inherit; color:var(--text); background:var(--bg); border:1px solid var(--line); border-radius:.45rem; padding:.5rem .7rem; }
+.directory-controls button { min-height:2.8rem; font:inherit; background:transparent; color:var(--accent); cursor:pointer; }
+.directory-controls button:hover { background:var(--accent); color:var(--bg); }
+.dataset-count { margin:1rem 0 .65rem; font-size:.93rem; }
+.directory .grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.dataset { display:grid; grid-template-columns:4.5rem minmax(0,1fr); gap:1rem; align-content:start; padding:1.1rem; }
+.dataset-thumb { display:grid; place-items:center; aspect-ratio:1; font:2rem/1 "Segoe UI Emoji","Apple Color Emoji",sans-serif; border:1px solid var(--line); border-radius:.55rem; background:radial-gradient(ellipse at 30% 15%,#25485b,#101a2b 79%); }
+.dataset-topic { margin-bottom:.35rem; font-size:.8rem; color:var(--muted); }
+.dataset h3 { font-size:1.15rem; margin-bottom:.5rem; overflow-wrap:anywhere; }
+.dataset-body>p:last-child { font-size:.95rem; }
+@media (max-width:48rem) { .directory .grid { grid-template-columns:1fr; } }
+@media (max-width:36rem) {
+  .directory-controls { grid-template-columns:1fr auto; }
+  .directory-controls label:first-child { grid-column:1/-1; }
+  .dataset { grid-template-columns:3rem minmax(0,1fr); gap:.7rem; padding:.85rem; }
+  .dataset-thumb { font-size:1.55rem; }
+}
+@media (max-width:22rem) { .directory-controls { grid-template-columns:1fr; } }
