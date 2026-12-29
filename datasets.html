@@ -1,3 +1,248 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Public model and dataset examples and full dataset listings from Cameron Jones."><title>Models and datasets · Alethea Projects</title><link rel="stylesheet" href="site.css"></head>
-<body><header><nav class="wrap" aria-label="Site navigation"><a href="index.html">Alethea Projects</a><div><a href="android.html">Android</a><a href="base-station.html">Base Station</a><a href="mesh.html">Mesh</a><a href="datasets.html">Datasets</a></div></nav></header><main><section class="wrap intro"><div><h1>Models and datasets</h1><p class="lead">Explore public samples and model examples, then browse the full dataset catalog.</p><div class="actions"><a class="button" href="https://huggingface.co/CJJones">Browse Hugging Face examples</a> <a class="button" href="https://datadeveloper1.gumroad.com/">Full datasets on Gumroad</a></div></div><img src="datasets.png" alt="Translucent research records arranged in a softly lit workspace"></section><section class="wrap grid" aria-label="Featured examples"><article><h2>Jeeney model example</h2><p>A published Jeeney text-generation model example.</p><a href="https://huggingface.co/CJJones/Jeeney_AI_200M_Reloaded_GPT">View the model card</a></article><article><h2>Conversation training</h2><p>A sample of synthetic dialogue for language-model training.</p><a href="https://huggingface.co/datasets/CJJones/LLM_Synthetic_Conversation_Core_Training_Data_Sample">Inspect the dataset sample</a></article><article><h2>Reference retrieval</h2><p>A Wikipedia question-and-answer dataset for RAG classification.</p><a href="https://huggingface.co/datasets/CJJones/Wikipedia_RAG_QA_Classification">Inspect the dataset</a></article></section><section class="wrap resources"><h2>Full dataset catalog</h2><p>Browse collections in technical support, embedded systems, vehicle diagnostics, and other domains. Check the listing for each dataset’s contents and terms.</p><a class="button" href="https://datadeveloper1.gumroad.com/">Browse Gumroad</a></section></main><footer><div class="wrap"><a href="index.html">Alethea Projects</a></div></footer></body></html>
+<body><header><nav class="wrap" aria-label="Site navigation"><a href="index.html">Alethea Projects</a><div><a href="android.html">Android</a><a href="base-station.html">Base Station</a><a href="mesh.html">Mesh</a><a href="datasets.html">Datasets</a></div></nav></header><main><section class="wrap intro"><div><h1>Models and datasets</h1><p class="lead">Explore public samples and model examples, then browse the full dataset catalog.</p><div class="actions"><a class="button" href="https://huggingface.co/CJJones">Browse Hugging Face examples</a> <a class="button" href="https://datadeveloper1.gumroad.com/">Full datasets on Gumroad</a></div></div><img src="datasets.png" alt="Translucent research records arranged in a softly lit workspace"></section><section class="wrap grid" aria-label="Featured examples"><article><h2>Jeeney model example</h2><p>A published Jeeney text-generation model example.</p><a href="https://huggingface.co/CJJones/Jeeney_AI_200M_Reloaded_GPT">View the model card</a></article><article><h2>Conversation training</h2><p>A sample of synthetic dialogue for language-model training.</p><a href="https://huggingface.co/datasets/CJJones/LLM_Synthetic_Conversation_Core_Training_Data_Sample">Inspect the dataset sample</a></article><article><h2>Reference retrieval</h2><p>A Wikipedia question-and-answer dataset for RAG classification.</p><a href="https://huggingface.co/datasets/CJJones/Wikipedia_RAG_QA_Classification">Inspect the dataset</a></article></section><section class="wrap resources directory" id="directory" aria-labelledby="directory-title">
+  <h2 id="directory-title">Dataset directory</h2>
+  <p>Browse all 29 public datasets in the <a href="https://huggingface.co/CJJones/datasets">CJJones Hugging Face catalog</a>.</p>
+  <div class="directory-controls" hidden>
+    <label>Search datasets <input id="dataset-search" type="search" placeholder="Try Java, navigation, or physics"></label>
+    <label>Topic <select id="dataset-topic"><option value="">All topics</option><option>Creative</option><option>Dialogue</option><option>Education</option><option>Engineering</option><option>Navigation</option><option>Retrieval</option><option>Software</option><option>Vehicles</option></select></label>
+    <output id="dataset-count" aria-live="polite">29 datasets</output>
+  </div>
+  <div class="grid" id="dataset-list">
+    <article class="dataset" data-topic="Dialogue">
+      <div class="dataset-thumb" aria-hidden="true">💬</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Dialogue</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/LLM_Synthetic_Conversation_Core_Training_Data_Sample">Synthetic conversation core</a></h3>
+        <p>A sample of reusable synthetic conversations for language-model training.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Education">
+      <div class="dataset-thumb" aria-hidden="true">🔤</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Education</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/Word_letters_Synthetic_Dialog">Word letters and spelling</a></h3>
+        <p>Synthetic dialogue about letters and word spelling.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Vehicles">
+      <div class="dataset-thumb" aria-hidden="true">🛻</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Vehicles</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/F150_Truck_Repair_LLM_Synthetic_Training_Data_Sample">Ford F-150 truck repair</a></h3>
+        <p>A synthetic training sample for pickup truck repair conversations.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Vehicles">
+      <div class="dataset-thumb" aria-hidden="true">🚘</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Vehicles</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/Vehicle_Diagnostics_LLM_Training_Sample">Vehicle diagnostics</a></h3>
+        <p>Sample conversations about diagnosing vehicle problems.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Retrieval">
+      <div class="dataset-thumb" aria-hidden="true">📚</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Retrieval</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/Wikipedia_RAG_QA_Classification">Wikipedia RAG Q&A classification</a></h3>
+        <p>Wikipedia question-and-answer data for retrieval and classification.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Software">
+      <div class="dataset-thumb" aria-hidden="true">⌨️</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Software</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/LLM_Training_Linux_Automation_1_Sample">Linux automation</a></h3>
+        <p>A sample of Linux automation training conversations.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Software">
+      <div class="dataset-thumb" aria-hidden="true">🗂️</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Software</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/ServiceNow_Search_NLP_2_JSON_LLM_Training_Sample">ServiceNow search to JSON</a></h3>
+        <p>Examples that turn natural-language ticket searches into structured JSON.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Navigation">
+      <div class="dataset-thumb" aria-hidden="true">🗺️</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Navigation</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/Synthetic_GP_City_GPS_Navigation_LLM_Multiturn">City GPS navigation</a></h3>
+        <p>Synthetic multi-turn dialogues for navigating city routes.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Engineering">
+      <div class="dataset-thumb" aria-hidden="true">📡</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Engineering</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/LLM_Training_Antenna_Design">Antenna design</a></h3>
+        <p>Training examples centered on antenna design.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Creative">
+      <div class="dataset-thumb" aria-hidden="true">🏰</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Creative</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/RPG_Scenes_LLM_Synthetic">Role-playing scenes</a></h3>
+        <p>Synthetic scenes for role-playing scenarios.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Education">
+      <div class="dataset-thumb" aria-hidden="true">🩺</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Education</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/Medical_Coding_Synthetic_Sample">Medical coding</a></h3>
+        <p>A sample of synthetic medical coding training examples.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Retrieval">
+      <div class="dataset-thumb" aria-hidden="true">📰</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Retrieval</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/News_Search_Sample">News search</a></h3>
+        <p>Example records for news search tasks.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Software">
+      <div class="dataset-thumb" aria-hidden="true">🛡️</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Software</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/Synthetic_PenTest_Reports">Synthetic penetration test reports</a></h3>
+        <p>Synthetic security assessment reports for report-oriented training.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Engineering">
+      <div class="dataset-thumb" aria-hidden="true">🎛️</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Engineering</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/Multiturn_Microcontroller-Arduino-LLM-Training">Arduino and microcontrollers</a></h3>
+        <p>Multi-turn training dialogue on microcontroller and Arduino topics.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Software">
+      <div class="dataset-thumb" aria-hidden="true">📊</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Software</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/Synthetic_Power_BI_Automation_Conversations_Sample">Power BI automation</a></h3>
+        <p>Synthetic conversations about Power BI workflows and automation.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Software">
+      <div class="dataset-thumb" aria-hidden="true">🧾</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Software</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/Quickbooks_LLM_Training_Sample">QuickBooks training sample</a></h3>
+        <p>Sample language-model training examples for QuickBooks workflows.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Education">
+      <div class="dataset-thumb" aria-hidden="true">⚛️</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Education</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/LLM_Training_Data_Physics">Physics training data</a></h3>
+        <p>Language-model training examples on physics topics.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Creative">
+      <div class="dataset-thumb" aria-hidden="true">✍️</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Creative</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/Synthetic_Story_Prompts">Synthetic story prompts</a></h3>
+        <p>Prompts for generating fictional stories.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Retrieval">
+      <div class="dataset-thumb" aria-hidden="true">🗃️</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Retrieval</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/Cosmopedia_QA_RAG_JSON_SQLite">Cosmopedia Q&A for RAG</a></h3>
+        <p>Question-and-answer data for retrieval workflows in JSON and SQLite.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Dialogue">
+      <div class="dataset-thumb" aria-hidden="true">🎧</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Dialogue</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/100k_Synthetic_LLM_Multiturn_Formatted_Tech_Support">Multi-turn technical support</a></h3>
+        <p>Formatted multi-turn conversations for technical support tasks.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Creative">
+      <div class="dataset-thumb" aria-hidden="true">⚔️</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Creative</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/RPG_DM_Simulation_Combat_LLM_Training">RPG combat simulation</a></h3>
+        <p>Training scenarios for role-playing combat and game-master simulation.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Navigation">
+      <div class="dataset-thumb" aria-hidden="true">🛰️</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Navigation</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/LLM_FineTune_Synhetic_Drone_Telemetry_Control">Drone telemetry and control</a></h3>
+        <p>Synthetic fine-tuning examples on drone telemetry and control.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Software">
+      <div class="dataset-thumb" aria-hidden="true">☕</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Software</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/Synthetic_Java_Dialog_And_Programs_LLM_Training">Java dialogue and programs</a></h3>
+        <p>Synthetic dialogue and program examples for Java training.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Education">
+      <div class="dataset-thumb" aria-hidden="true">🧮</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Education</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/Elementary_Math_Word_Problems_LLM_Training_Short">Elementary math word problems</a></h3>
+        <p>Short elementary mathematics word problems for language-model training.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Navigation">
+      <div class="dataset-thumb" aria-hidden="true">🧭</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Navigation</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/Synthetic_UAV_Scenario_LLM_MultiTurn_GPS_Navigation">UAV GPS navigation scenarios</a></h3>
+        <p>Synthetic multi-turn navigation scenarios for unmanned aircraft.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Engineering">
+      <div class="dataset-thumb" aria-hidden="true">⚡</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Engineering</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/LLM_Electrical_Engineering_Educational_Synthetic_Dialog">Electrical engineering dialogue</a></h3>
+        <p>Synthetic educational dialogue on electrical engineering.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Software">
+      <div class="dataset-thumb" aria-hidden="true">📁</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Software</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/Linux_File_Operations_LLM_Training_Sample">Linux file operations</a></h3>
+        <p>Sample training examples for Linux file management tasks.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Education">
+      <div class="dataset-thumb" aria-hidden="true">🌱</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Education</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/Gardening_LLM_Synthetic_Training_Multiturn_Dialog">Gardening dialogue</a></h3>
+        <p>Synthetic multi-turn conversations about gardening.</p>
+      </div>
+    </article>
+    <article class="dataset" data-topic="Navigation">
+      <div class="dataset-thumb" aria-hidden="true">✈️</div>
+      <div class="dataset-body">
+        <p class="dataset-topic">Navigation</p>
+        <h3><a href="https://huggingface.co/datasets/CJJones/LLM_Flight_Scenarios_MultiTurn_Synthetic">Flight scenarios</a></h3>
+        <p>Synthetic multi-turn data built around flight scenarios.</p>
+      </div>
+    </article>
+  </div>
+  <p id="dataset-empty" hidden>No datasets match this search.</p>
+</section>
+<script src="datasets.js" defer></script>
+<section class="wrap resources"><h2>Full dataset catalog</h2><p>Browse collections in technical support, embedded systems, vehicle diagnostics, and other domains. Check the listing for each dataset’s contents and terms.</p><a class="button" href="https://datadeveloper1.gumroad.com/">Browse Gumroad</a></section></main><footer><div class="wrap"><a href="index.html">Alethea Projects</a></div></footer></body></html>

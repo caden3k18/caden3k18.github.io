@@ -6,3 +6,16 @@ main section{padding-block:clamp(2rem,5vw,4rem)}h1,h2,h3,p{margin-top:0}h1,h2,h3
 .button{border:1px solid var(--accent);border-radius:.45rem;padding:.55rem .95rem;font-weight:700;text-decoration:none}.button:hover{background:var(--accent);color:#091722}.intro{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}.intro img,.card img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}.intro img{border-radius:.8rem;border:1px solid var(--line)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem}article{background:var(--panel);border:1px solid var(--line);border-radius:.8rem;padding:1.35rem}article p:last-child{margin-bottom:0}.card{overflow:hidden;padding:0}.card div{padding:1.35rem}.resources{border-top:1px solid var(--line)}.resources ul{padding-left:1.3rem}
 @media(max-width:44rem){.intro{grid-template-columns:1fr}.hero{align-items:end;padding-top:11rem;background-position:70% top;background-image:linear-gradient(0deg,#080d17 4%,#080d17dc 36%,#080d1740 88%),url("alethea-banner.png")}}
+
+.directory-controls { display:flex; flex-wrap:wrap; gap:1rem; align-items:end; margin:1.25rem 0; }
+.directory-controls[hidden],.dataset[hidden],#dataset-empty[hidden] { display:none; }
+.directory-controls label { display:grid; flex:1 1 12rem; gap:.25rem; color:var(--muted); }
+.directory-controls input,.directory-controls select { width:100%; font:inherit; color:var(--text); background:var(--panel); border:1px solid var(--line); border-radius:.4rem; padding:.55rem; }
+.directory-controls output { padding:.55rem 0; }
+.dataset { --thumb:#194755; overflow:hidden; padding:0; }
+.dataset[data-topic="Education"],.dataset[data-topic="Creative"] { --thumb:#41345d; }
+.dataset[data-topic="Vehicles"],.dataset[data-topic="Engineering"] { --thumb:#4d3b2d; }
+.dataset[data-topic="Software"] { --thumb:#253e64; }
+.dataset-thumb { display:grid; place-items:center; min-height:8rem; font:3.3rem/1 "Segoe UI Emoji","Apple Color Emoji",sans-serif; background:radial-gradient(ellipse at 50% 30%,var(--thumb),transparent 72%),repeating-linear-gradient(135deg,#ffffff0b 0 1px,transparent 1px 14px),#0a1221; border-bottom:1px solid var(--line); }
+.dataset-body { padding:1.15rem; }
+.dataset-topic { font-size:.84rem; margin-bottom:.45rem; }
